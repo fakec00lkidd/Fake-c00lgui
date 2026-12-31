@@ -1038,7 +1038,6 @@ loadhttp("https://rawscripts.net/raw/Universal-Script-Soul-Reaper-F3X-Script-865
     end,
     MorphPage
 )
-
 CreateButton(
     "krystal dance v1",
     "krystal movement",
@@ -1048,7 +1047,6 @@ loadhttp("https://scriptblox.com/raw/Universal-Script-Krystal-Dance-V1-To-F3X-24
     end,
     MorphPage
 )
-
 CreateButton(
     "wings",
     "red chicken wings",
@@ -1057,6 +1055,25 @@ CreateButton(
 loadhttp("https://scriptblox.com/raw/F3X-Building-Tools-Bird-Wings-F3X-245628")
     end,
     MorphPage
+)
+CreateButton(
+    "goner script",
+    "gooner script",
+    function()
+        Request(";r6")
+loadhttp("https://rawscripts.net/raw/Universal-Script-GONER-F3X-Script-R6-210773")
+    end,
+    MorphPage
+)
+
+CreateButton(
+    "minecraft sword",
+    "mincraft",
+    function()
+        Request(";r6")
+loadhttp("https://rawscripts.net/raw/Universal-Script-Diamonds-Sword-F3X-by-v0idc0re-239577")
+    end,
+    GearsPage
 )
 
 local page5 = Makeapageidk()
@@ -1304,6 +1321,14 @@ CreateButton(
     "you are chicken",
     function()
 loadhttp("https://pastefy.app/oKjpLcxF/raw")
+    end,
+    f3xpage
+)
+CreateButton(
+    "parts rain",
+    "partzz raiin",
+    function()
+loadhttp("https://pastebin.com/raw/S68pe1y6")
     end,
     f3xpage
 )
