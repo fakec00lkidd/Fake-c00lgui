@@ -1038,6 +1038,27 @@ loadhttp("https://rawscripts.net/raw/Universal-Script-Soul-Reaper-F3X-Script-865
     end,
     MorphPage
 )
+
+CreateButton(
+    "krystal dance v1",
+    "krystal movement",
+    function()
+        Request(";r6")
+loadhttp("https://scriptblox.com/raw/Universal-Script-Krystal-Dance-V1-To-F3X-244938")
+    end,
+    MorphPage
+)
+
+CreateButton(
+    "wings",
+    "red chicken wings",
+    function()
+        Request(";r6")
+loadhttp("https://scriptblox.com/raw/F3X-Building-Tools-Bird-Wings-F3X-245628")
+    end,
+    MorphPage
+)
+
 local page5 = Makeapageidk()
 sut(page5,
     "Thank you for using fake c00lgui!\n\nHave any questions or suggestions? Dm at @fake_c00lkldd!\n\nSpecial thanks to:\nfake c00lkidd: Beta testing\nTrusted members of team fake c00lkidd: Being ultra c00l\nserversider(zzz/xz): Being ultra c00l",
